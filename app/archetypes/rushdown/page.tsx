@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import ArchetypeLayout from "../../components/archetypes/ArchetypeLayout";
 import CharacterGrid, { Character } from "../../components/archetypes/CharacterGrid";
+
+export const metadata: Metadata = {
+  title: "Rushdown : l'archétype agressif | BegiGuide",
+  description: "Qu'est-ce qu'un rushdown dans les jeux de combat ? Forces, faiblesses et exemples de personnages qui mettent la pression, comme Cammy ou Sol Badguy.",
+};
 
 const characters: Character[] = [
   {

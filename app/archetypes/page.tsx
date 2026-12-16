@@ -1,6 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 
 import { Roboto } from "next/font/google";
+
+export const metadata: Metadata = {
+  title: "Archétypes de personnages dans les jeux de combat | BegiGuide",
+  description: "Shoto, grappler, rushdown, zoner, marionnettiste, stances : comprenez les grands archétypes de personnages des jeux de combat pour choisir votre main.",
+};
 
 const roboto = Roboto({ subsets: ['latin'], weight: '500' });
 

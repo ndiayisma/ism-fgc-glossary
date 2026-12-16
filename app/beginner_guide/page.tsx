@@ -1,6 +1,12 @@
+import type { Metadata } from "next";
 import { Roboto } from "next/font/google";
 
 import Section from "../components/Section";
+
+export const metadata: Metadata = {
+  title: "Guide du débutant : apprendre les jeux de combat | BegiGuide",
+  description: "Numérotation, motion inputs, neutral, frame data, contre-attaque, garde, combos : les bases des jeux de combat expliquées simplement aux débutants.",
+};
 
 const roboto = Roboto({ subsets: ['latin'], weight: '500' });
 

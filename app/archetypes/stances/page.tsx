@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import ArchetypeLayout from "../../components/archetypes/ArchetypeLayout";
 import CharacterGrid, { Character } from "../../components/archetypes/CharacterGrid";
+
+export const metadata: Metadata = {
+  title: "Stances : les personnages à postures multiples | BegiGuide",
+  description: "Qu'est-ce qu'un personnage à stances dans les jeux de combat ? Fonctionnement, forces, faiblesses et exemples comme Leo Whitefang ou Gen.",
+};
 
 const characters: Character[] = [
   {

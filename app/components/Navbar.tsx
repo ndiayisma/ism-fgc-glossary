@@ -24,6 +24,7 @@ const Navbar = () => {
       ],
     },
     { href: '/choose', label: 'Quel jeu choisir ?' },
+    { href: '/evo', label: 'Résultats EVO' },
   ];
 
   // 1. Close mobile menu on route change

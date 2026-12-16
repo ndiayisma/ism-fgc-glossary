@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import ArchetypeLayout from "../../components/archetypes/ArchetypeLayout";
 import CharacterGrid, { Character } from "../../components/archetypes/CharacterGrid";
+
+export const metadata: Metadata = {
+  title: "Low HP : les personnages à PV réduits | BegiGuide",
+  description: "Qu'est-ce qu'un personnage low HP dans les jeux de combat ? Pourquoi moins de vie, ce qu'ils offrent en échange, et des exemples comme Chipp Zanuff.",
+};
 
 const pixie: Character[] = [
   {

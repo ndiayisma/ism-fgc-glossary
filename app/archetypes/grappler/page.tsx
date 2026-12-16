@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import ArchetypeLayout from "../../components/archetypes/ArchetypeLayout";
 import CharacterGrid, { Character } from "../../components/archetypes/CharacterGrid";
+
+export const metadata: Metadata = {
+  title: "Grappler : l'archétype des lutteurs | BegiGuide",
+  description: "Qu'est-ce qu'un grappler dans les jeux de combat ? Forces, faiblesses et exemples de personnages spécialistes des projections comme Zangief ou Tizoc.",
+};
 
 const characters: Character[] = [
   {

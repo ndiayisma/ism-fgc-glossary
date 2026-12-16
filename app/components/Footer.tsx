@@ -21,7 +21,7 @@ export default function Footer() {
         { label: "Accueil", href: "/" },
         { label: "Guide Débutants", href: "/beginner_guide" },
         { label: "Archétypes", href: "/archetypes" },
-        { label: "Quel jeux choisir ?", href: "/choose" },
+        { label: "Quel jeu choisir ?", href: "/choose" },
       ],
     },
     {

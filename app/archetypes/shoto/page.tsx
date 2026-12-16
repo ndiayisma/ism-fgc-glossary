@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import ArchetypeLayout from "../../components/archetypes/ArchetypeLayout";
 import CharacterGrid, { Character } from "../../components/archetypes/CharacterGrid";
+
+export const metadata: Metadata = {
+  title: "Shoto : l'archétype équilibré | BegiGuide",
+  description: "Qu'est-ce qu'un shoto dans les jeux de combat ? Forces, faiblesses et exemples de personnages polyvalents comme Ryu, idéaux pour débuter.",
+};
 
 // Données des personnages de type Shoto
 const characters: Character[] = [

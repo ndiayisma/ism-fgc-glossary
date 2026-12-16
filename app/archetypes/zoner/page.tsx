@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import ArchetypeLayout from "../../components/archetypes/ArchetypeLayout";
 import CharacterGrid, { Character } from "../../components/archetypes/CharacterGrid";
+
+export const metadata: Metadata = {
+  title: "Zoner : l'archétype à distance | BegiGuide",
+  description: "Qu'est-ce qu'un zoner dans les jeux de combat ? Forces, faiblesses et exemples de personnages qui contrôlent l'espace, comme Dhalsim ou Axl Low.",
+};
 
 const characters: Character[] = [
   {

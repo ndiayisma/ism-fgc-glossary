@@ -1,8 +1,14 @@
+import type { Metadata } from "next";
 import { Roboto } from "next/font/google";
 
 import GameStyleFilter from "../components/choose/GameStyleFilter";
 import Section from "../components/Section";
 import FadeIn from "../components/FadeIn";
+
+export const metadata: Metadata = {
+  title: "Quel jeu de combat choisir pour débuter ? | BegiGuide",
+  description: "Street Fighter 6, Tekken 8, Guilty Gear Strive, Dragon Ball FighterZ… Comparez les jeux de combat par style (traditionnel, anime, tag team, 3D) pour trouver le vôtre.",
+};
 
 const roboto = Roboto({ subsets: ['latin'], weight: '500' });
 
@@ -12,7 +18,7 @@ export default function Choose() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl">
         <div className="mb-8">
           <FadeIn>
-            <h1 className={`${roboto.className} text-5xl font-extrabold text-white tracking-tight`}>Quel jeux choisir ?</h1>
+            <h1 className={`${roboto.className} text-5xl font-extrabold text-white tracking-tight`}>Quel jeu choisir ?</h1>
             <p className="mt-4 text-white/80 leading-relaxed">
               Vous voulez débuter sur un jeu en particulier après avoir vu quelques gameplays mais ne savez pas sur lequel vous investir ou de jouer occasionnellement ?
             </p>

@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "BegiGuide - Guide pour débutants dans le FGC",
-  description: "Gerez votre expérience dans le FGC avec un guide pour débutants, des archétypes, et des tutoriels détaillés.",
+  description: "Apprenez les jeux de combat avec un guide pour débutants, des archétypes de personnages et des conseils pour choisir votre premier jeu.",
 };
 
 export default function RootLayout({
@@ -29,7 +29,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="fr" className="scroll-smooth">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >

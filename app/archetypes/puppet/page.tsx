@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import ArchetypeLayout from "../../components/archetypes/ArchetypeLayout";
 import CharacterGrid, { Character } from "../../components/archetypes/CharacterGrid";
+
+export const metadata: Metadata = {
+  title: "Marionnettiste (puppet) : l'archétype à double personnage | BegiGuide",
+  description: "Qu'est-ce qu'un personnage marionnettiste dans les jeux de combat ? Fonctionnement, forces, faiblesses et exemples comme Zato-1 ou Chaos.",
+};
 
 const characters: Character[] = [
   {
