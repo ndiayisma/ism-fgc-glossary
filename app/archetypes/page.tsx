@@ -42,13 +42,14 @@ const classicArchetypes: Archetype[] = [
 ];
 
 // Archétypes plus spécifiques, souvent moins adaptés pour débuter.
-// Pas encore d'artwork : la carte utilise alors un dégradé en fond.
+// Sans artwork (icon), la carte utilise un dégradé en fond.
 const advancedArchetypes: Archetype[] = [
   {
     name: "Marionnettiste",
     subtitle: "Double personnage",
     description: "Des personnages qui contrôlent deux combattants à la fois pour créer des mix-ups difficiles à anticiper.",
     href: "/archetypes/puppet",
+    icon: "/exemples/carl-clover.png",
     gradient: "from-indigo-700 to-purple-900",
   },
   {
