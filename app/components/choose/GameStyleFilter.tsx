@@ -23,7 +23,7 @@ const games: Game[] = [
   { name: "BlazBlue", category: "Anime", logo: "/box_art/bbcf_box.jpg" },
   { name: "Under Night In-Birth", category: "Anime", logo: "/box_art/uni2_box.jpg" },
   { name: "Marvel Tokon", category: "Tag Team", logo: "/box_art/tokon_box.jpg" },
-  { name: "Dragon Ball FighterZ", category: "Tag Team", logo: "/box_art/dbfz_cover_art.jpg" },
+  { name: "Dragon Ball FighterZ", category: "Tag Team", logo: "/box_art/DBFZ_cover_art.jpg" },
   { name: "Tekken 8", category: "3D", logo: "/box_art/tekken8_box.jpg" },
   { name: "Soul Calibur VI", category: "3D", logo: "/box_art/scvi_box.jpg" },
   { name: "Virtua Fighter 5", category: "3D", logo: "/box_art/vf5_box.jpeg" },

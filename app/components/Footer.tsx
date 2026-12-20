@@ -25,12 +25,15 @@ export default function Footer() {
       ],
     },
     {
-      title: "Archétypes Classiques",
+      title: "Archétypes",
       links: [
         { label: "Shoto", href: "/archetypes/shoto" },
         { label: "Rushdown", href: "/archetypes/rushdown" },
         { label: "Zoner", href: "/archetypes/zoner" },
         { label: "Grappler", href: "/archetypes/grappler" },
+        { label: "Marionnettiste", href: "/archetypes/puppet" },
+        { label: "Stances", href: "/archetypes/stances" },
+        { label: "Low HP", href: "/archetypes/lowhp" },
       ],
     },
     {
