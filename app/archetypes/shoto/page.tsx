@@ -12,37 +12,49 @@ const characters: Character[] = [
   {
     name: "Son Goku SSJ",
     game: "Dragon Ball FighterZ",
-    portrait: "/characters/gokussj.png",
+    portrait: "/characters/shoto/gokussj.png",
     gameLogo: "/games/dbfz_logo.png",
+  },
+  {
+    name: "Lux",
+    game: "2XKO",
+    portrait: "/characters/shoto/lux.webp",
+    gameLogo: "/games/2xko_logo.png"
   },
   {
     name: "Ryu",
     game: "Street Fighter 6",
-    portrait: "/characters/ryu.png", // Placeholder temporaire
+    portrait: "/characters/shoto/ryu.png", // Placeholder temporaire
     gameLogo: "/games/sf6_logo.png",
   },
   {
     name: "Luke",
     game: "Street Fighter 6",
-    portrait: "/characters/luke.png", // Placeholder temporaire
+    portrait: "/characters/shoto/luke.png", // Placeholder temporaire
     gameLogo: "/games/sf6_logo.png",
   },
   {
     name: "Terry Bogard",
     game: "Fatal Fury",
-    portrait: "/characters/terry.png", // Placeholder temporaire
+    portrait: "/characters/shoto/terry.png", // Placeholder temporaire
+    gameLogo: "/games/cotw_logo.png",
+  },
+  {
+    name: "Rock Howard",
+    game: "Fatal Fury",
+    portrait: "/characters/shoto/rock.png", // Placeholder temporaire
     gameLogo: "/games/cotw_logo.png",
   },
   {
     name: "Hyde",
     game: "Under Night In-Birth",
-    portrait: "/characters/hyde_uni2.png", // Placeholder temporaire
+    portrait: "/characters/shoto/hyde_uni2.png", // Placeholder temporaire
     gameLogo: "/games/uni2_logo.png",
   },
   {
     name: "Gran",
     game: "Granblue Fantasy Versus",
-    portrait: "/characters/gran.png", // Placeholder temporaire
+    portrait: "/characters/shoto/gran.png", // Placeholder temporaire
     gameLogo: "/games/gbvsr_logo.png",
   },
 ];

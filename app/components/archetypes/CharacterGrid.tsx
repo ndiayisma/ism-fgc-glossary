@@ -7,6 +7,8 @@ export type Character = {
   game: string;
   portrait: string;
   gameLogo: string;
+  /** Remonte le portrait dans son cadre (en % de la hauteur), utile pour les images larges. */
+  offsetY?: number;
 };
 
 /**
@@ -27,33 +29,37 @@ export default function CharacterGrid({
           {title}
         </h2>
       )}
-      {/* max-w calé sur 4 cartes (w-36) + 3 gaps (gap-6) pour ne jamais dépasser 4 par ligne */}
-      <div className="flex flex-wrap justify-center gap-6 max-w-[46rem] mx-auto">
+      {/* max-w calé sur 4 cartes (w-40) + 3 gaps (gap-6) pour ne jamais dépasser 4 par ligne */}
+      <div className="flex flex-wrap justify-center gap-6 max-w-[44.5rem] mx-auto">
         {characters.map((char) => (
           <div
             key={char.name}
-            className="group flex flex-col items-center gap-3 w-32 sm:w-36 rounded-xl bg-white/5 border border-white/10 p-4 hover:bg-white/10 hover:border-purple-400/40 hover:-translate-y-1 transition-all duration-300"
+            className="group flex flex-col items-center gap-3 w-36 sm:w-40 rounded-xl bg-white/5 border border-white/10 p-3 hover:bg-white/10 hover:border-purple-400/40 hover:-translate-y-1 transition-all duration-300"
           >
-            {/* 1. Character Portrait */}
-            <div className="relative w-22 h-22 sm:w-24 sm:h-24 overflow-hidden rounded-lg bg-white/5">
+            {/* 1. Cadre du portrait : le perso reste à l'intérieur (overflow-hidden) */}
+            <div className="relative w-full h-40 sm:h-44 overflow-hidden rounded-lg bg-gradient-to-b from-purple-300/25 via-white/10 to-transparent">
               <img
                 src={char.portrait}
                 alt={`Portrait de ${char.name}`}
-                className="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-110"
+                style={char.offsetY ? { translate: `0 -${char.offsetY}%` } : undefined}
+                className="absolute inset-0 w-full h-full object-contain object-bottom pt-2 origin-bottom transition-transform duration-300 group-hover:scale-105"
+              />
+
+              {/* 2. Ombre en bas du cadre, par-dessus le perso */}
+              <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/85 via-black/40 to-transparent pointer-events-none" />
+
+              {/* 3. Logo du jeu posé sur l'ombre */}
+              <img
+                src={char.gameLogo}
+                alt={`Logo ${char.game}`}
+                className="absolute bottom-2 left-1/2 -translate-x-1/2 h-9 sm:h-10 w-auto max-w-[85%] object-contain drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)]"
               />
             </div>
 
-            {/* 2. Character Name */}
+            {/* 4. Nom du personnage */}
             <p className={`${roboto.className} text-sm font-semibold text-white text-center leading-tight`}>
               {char.name}
             </p>
-
-            {/* 3. Game Logo */}
-            <img
-              src={char.gameLogo}
-              alt={`Logo ${char.game}`}
-              className="h-12 w-auto object-contain opacity-70 transition-opacity duration-300 group-hover:opacity-100"
-            />
           </div>
         ))}
       </div>

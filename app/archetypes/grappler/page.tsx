@@ -39,9 +39,10 @@ const characters: Character[] = [
     gameLogo: "/games/dbfz_logo.png",
   },
   {
-    name: "Waldestein",
+    name: "Waldstein",
     game: "Under Night In-Birth",
     portrait: "/characters/grappler/waldstein.png",
+    offsetY: 22,
     gameLogo: "/games/uni2_logo.png",
   },
   {
@@ -53,7 +54,7 @@ const characters: Character[] = [
   {
     name: "King",
     game: "Tekken",
-    portrait: "/characters/grappler/king.jpg",
+    portrait: "/characters/grappler/king_new.webp",
     gameLogo: "/games/tekken8_logo.webp",
   },
 ];
