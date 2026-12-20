@@ -48,7 +48,7 @@ const characters: Character[] = [
   {
     name: "Hyde",
     game: "Under Night In-Birth",
-    portrait: "/characters/shoto/hyde_uni2.png", // Placeholder temporaire
+    portrait: "/characters/shoto/hyde.png", // Placeholder temporaire
     gameLogo: "/games/uni2_logo.png",
   },
   {

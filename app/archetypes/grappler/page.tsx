@@ -42,7 +42,6 @@ const characters: Character[] = [
     name: "Waldstein",
     game: "Under Night In-Birth",
     portrait: "/characters/grappler/waldstein.png",
-    offsetY: 22,
     gameLogo: "/games/uni2_logo.png",
   },
   {
